@@ -1,0 +1,25 @@
+server:
+  port: 8762
+
+spring:
+  application:
+    name: eureka-server-2
+  security:
+    user:
+      name: admin
+      password: admin123
+
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    service-url:
+      defaultZone: http://admin:admin123@localhost:8761/eureka/,http://admin:admin123@localhost:8763/eureka/
+  instance:
+    hostname: localhost
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics

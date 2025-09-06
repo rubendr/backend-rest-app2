@@ -1,0 +1,5 @@
+com\example\eurekaserver\EurekaServerApplication.class
+com\example\eurekaserver\config\SecurityConfig.class
+com\example\eurekaserver\controller\LoginController.class
+com\example\eurekaserver\config\EnhancedSecurityConfig.class
+com\example\eurekaserver\controller\DashboardController.class
